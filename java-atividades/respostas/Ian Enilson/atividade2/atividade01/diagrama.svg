@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1108" height="494" viewBox="0 0 1108 494" font-family="monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="554" y="30" text-anchor="middle" font-size="17" font-weight="bold">Atividade 1 - Sistema de Funcionários</text>
+<path d="M 264 310 L 264 275 L 554 275" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M 828 310 L 828 275 L 554 275" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M 554 240 L 554 275" stroke="#222" stroke-width="1.5"/>
+<polygon points="554,240 545,256 563,256" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+<rect x="358.0" y="50" width="392" height="190" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+<line x1="358.0" y1="80" x2="750" y2="80" stroke="#222"/>
+<text x="554" y="70" text-anchor="middle" font-weight="bold" font-size="15">Funcionario</text>
+<text x="368.0" y="100" font-size="13">- nome : String</text>
+<text x="368.0" y="118" font-size="13">- salario : double</text>
+<line x1="358.0" y1="130" x2="750" y2="130" stroke="#222"/>
+<text x="368.0" y="154" font-size="13">+ Funcionario(nome : String, salario : double)</text>
+<text x="368.0" y="172" font-size="13">+ getNome() : String</text>
+<text x="368.0" y="190" font-size="13">+ getSalario() : double</text>
+<text x="368.0" y="208" font-size="13">+ calcularSalario() : double</text>
+<text x="368.0" y="226" font-size="13">+ exibirDados() : void</text>
+<rect x="20.0" y="310" width="488" height="154" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+<line x1="20.0" y1="340" x2="508" y2="340" stroke="#222"/>
+<text x="264" y="330" text-anchor="middle" font-weight="bold" font-size="15">Gerente</text>
+<text x="30.0" y="360" font-size="13">- bonus : double</text>
+<line x1="20.0" y1="372" x2="508" y2="372" stroke="#222"/>
+<text x="30.0" y="396" font-size="13">+ Gerente(nome : String, salario : double, bonus : double)</text>
+<text x="30.0" y="414" font-size="13">+ getBonus() : double</text>
+<text x="30.0" y="432" font-size="13">+ calcularSalario() : double</text>
+<text x="30.0" y="450" font-size="13">+ exibirDados() : void</text>
+<rect x="568.0" y="310" width="520" height="154" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+<line x1="568.0" y1="340" x2="1088" y2="340" stroke="#222"/>
+<text x="828" y="330" text-anchor="middle" font-weight="bold" font-size="15">Vendedor</text>
+<text x="578.0" y="360" font-size="13">- comissao : double</text>
+<line x1="568.0" y1="372" x2="1088" y2="372" stroke="#222"/>
+<text x="578.0" y="396" font-size="13">+ Vendedor(nome : String, salario : double, comissao : double)</text>
+<text x="578.0" y="414" font-size="13">+ getComissao() : double</text>
+<text x="578.0" y="432" font-size="13">+ calcularSalario() : double</text>
+<text x="578.0" y="450" font-size="13">+ exibirDados() : void</text>
+</svg>

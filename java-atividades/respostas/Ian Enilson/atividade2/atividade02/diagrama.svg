@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="956" height="494" viewBox="0 0 956 494" font-family="monospace">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="478" y="30" text-anchor="middle" font-size="17" font-weight="bold">Atividade 2 - Sistema de Animais</text>
+<path d="M 244 310 L 244 275 L 478 275" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M 732 310 L 732 275 L 478 275" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M 478 240 L 478 275" stroke="#222" stroke-width="1.5"/>
+<polygon points="478,240 469,256 487,256" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+<rect x="322.0" y="50" width="312" height="190" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+<line x1="322.0" y1="80" x2="634" y2="80" stroke="#222"/>
+<text x="478" y="70" text-anchor="middle" font-weight="bold" font-size="15">Animal</text>
+<text x="332.0" y="100" font-size="13">- nome : String</text>
+<text x="332.0" y="118" font-size="13">- idade : int</text>
+<line x1="322.0" y1="130" x2="634" y2="130" stroke="#222"/>
+<text x="332.0" y="154" font-size="13">+ Animal(nome : String, idade : int)</text>
+<text x="332.0" y="172" font-size="13">+ getNome() : String</text>
+<text x="332.0" y="190" font-size="13">+ getIdade() : int</text>
+<text x="332.0" y="208" font-size="13">+ emitirSom() : void</text>
+<text x="332.0" y="226" font-size="13">+ exibirDados() : void</text>
+<rect x="20.0" y="310" width="448" height="154" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+<line x1="20.0" y1="340" x2="468" y2="340" stroke="#222"/>
+<text x="244" y="330" text-anchor="middle" font-weight="bold" font-size="15">Cachorro</text>
+<text x="30.0" y="360" font-size="13">- raca : String</text>
+<line x1="20.0" y1="372" x2="468" y2="372" stroke="#222"/>
+<text x="30.0" y="396" font-size="13">+ Cachorro(nome : String, idade : int, raca : String)</text>
+<text x="30.0" y="414" font-size="13">+ getRaca() : String</text>
+<text x="30.0" y="432" font-size="13">+ emitirSom() : void</text>
+<text x="30.0" y="450" font-size="13">+ exibirDados() : void</text>
+<rect x="528.0" y="310" width="408" height="154" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+<line x1="528.0" y1="340" x2="936" y2="340" stroke="#222"/>
+<text x="732" y="330" text-anchor="middle" font-weight="bold" font-size="15">Gato</text>
+<text x="538.0" y="360" font-size="13">- cor : String</text>
+<line x1="528.0" y1="372" x2="936" y2="372" stroke="#222"/>
+<text x="538.0" y="396" font-size="13">+ Gato(nome : String, idade : int, cor : String)</text>
+<text x="538.0" y="414" font-size="13">+ getCor() : String</text>
+<text x="538.0" y="432" font-size="13">+ emitirSom() : void</text>
+<text x="538.0" y="450" font-size="13">+ exibirDados() : void</text>
+</svg>
