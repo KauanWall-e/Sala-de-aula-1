@@ -1,0 +1,36 @@
+@startuml
+title Atividade 7 - Sistema de Biblioteca
+skinparam classAttributeIconSize 0
+
+class MaterialBiblioteca {
+  - titulo : String
+  - anoPublicacao : int
+  --
+  + MaterialBiblioteca(titulo : String, anoPublicacao : int)
+  + getTitulo() : String
+  + getAnoPublicacao() : int
+  + exibirInformacoes() : void
+  + calcularPrazoEmprestimo() : int
+}
+
+class Livro {
+  - autor : String
+  --
+  + Livro(titulo : String, anoPublicacao : int, autor : String)
+  + getAutor() : String
+  + exibirInformacoes() : void
+  + calcularPrazoEmprestimo() : int
+}
+
+class Revista {
+  - edicao : int
+  --
+  + Revista(titulo : String, anoPublicacao : int, edicao : int)
+  + getEdicao() : int
+  + exibirInformacoes() : void
+  + calcularPrazoEmprestimo() : int
+}
+
+MaterialBiblioteca <|-- Livro
+MaterialBiblioteca <|-- Revista
+@enduml

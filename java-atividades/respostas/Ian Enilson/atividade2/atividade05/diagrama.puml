@@ -1,0 +1,38 @@
+@startuml
+title Atividade 5 - Sistema Bancário
+skinparam classAttributeIconSize 0
+
+class ContaBancaria {
+  - titular : String
+  - saldo : double
+  --
+  + ContaBancaria(titular : String, saldo : double)
+  + getTitular() : String
+  + getSaldo() : double
+  + depositar(valor : double) : void
+  + sacar(valor : double) : void
+  # debitar(valorTotal : double) : boolean
+  # creditar(valor : double) : void
+  + exibirSaldo() : void
+}
+
+class ContaCorrente {
+  - taxaSaque : double
+  --
+  + ContaCorrente(titular : String, saldo : double, taxaSaque : double)
+  + getTaxaSaque() : double
+  + sacar(valor : double) : void
+}
+
+class ContaPoupanca {
+  - taxaRendimento : double
+  --
+  + ContaPoupanca(titular : String, saldo : double, taxaRendimento : double)
+  + getTaxaRendimento() : double
+  + sacar(valor : double) : void
+  + aplicarRendimento() : void
+}
+
+ContaBancaria <|-- ContaCorrente
+ContaBancaria <|-- ContaPoupanca
+@enduml

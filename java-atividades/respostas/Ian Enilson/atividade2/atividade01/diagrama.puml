@@ -1,0 +1,36 @@
+@startuml
+title Atividade 1 - Sistema de Funcionários
+skinparam classAttributeIconSize 0
+
+class Funcionario {
+  - nome : String
+  - salario : double
+  --
+  + Funcionario(nome : String, salario : double)
+  + getNome() : String
+  + getSalario() : double
+  + calcularSalario() : double
+  + exibirDados() : void
+}
+
+class Gerente {
+  - bonus : double
+  --
+  + Gerente(nome : String, salario : double, bonus : double)
+  + getBonus() : double
+  + calcularSalario() : double
+  + exibirDados() : void
+}
+
+class Vendedor {
+  - comissao : double
+  --
+  + Vendedor(nome : String, salario : double, comissao : double)
+  + getComissao() : double
+  + calcularSalario() : double
+  + exibirDados() : void
+}
+
+Funcionario <|-- Gerente
+Funcionario <|-- Vendedor
+@enduml
