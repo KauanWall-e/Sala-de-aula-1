@@ -1,0 +1,34 @@
+# Diagrama UML — Atividade 02 (Sistema de Animais)
+
+```mermaid
+classDiagram
+    class Animal {
+        -nome : String
+        -idade : int
+        +Animal(nome : String, idade : int)
+        +getNome() : String
+        +setNome(nome : String) : void
+        +getIdade() : int
+        +setIdade(idade : int) : void
+        +emitirSom() : void
+        +exibirDados() : void
+    }
+    class Cachorro {
+        -raca : String
+        +Cachorro(nome : String, idade : int, raca : String)
+        +getRaca() : String
+        +setRaca(raca : String) : void
+        +emitirSom() : void
+        +exibirDados() : void
+    }
+    class Gato {
+        -cor : String
+        +Gato(nome : String, idade : int, cor : String)
+        +getCor() : String
+        +setCor(cor : String) : void
+        +emitirSom() : void
+        +exibirDados() : void
+    }
+    Animal <|-- Cachorro
+    Animal <|-- Gato
+```

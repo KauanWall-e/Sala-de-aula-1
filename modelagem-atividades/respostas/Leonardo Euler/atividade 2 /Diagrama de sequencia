@@ -1,0 +1,19 @@
+sequenceDiagram
+    actor U as Usuario
+    participant S as SistemaBiblioteca
+    participant Ex as Exemplar
+    participant Em as Emprestimo
+
+    U->>S: 1. solicitarEmprestimo()
+    S->>Ex: 2. verificarDisponibilidade()
+    Ex-->>S: retorna status (disponivel)
+
+    alt exemplar disponivel == true
+        S->>S: 3. verificarAutorizacao(usuario)
+        create participant Em
+        S->>Em: 4. registrarEmprestimo()
+        S->>Ex: alterarStatus(false)
+        S-->>U: 5. confirmarOperacao()
+    else exemplar disponivel == false
+        S-->>U: informarIndisponibilidade()
+    end

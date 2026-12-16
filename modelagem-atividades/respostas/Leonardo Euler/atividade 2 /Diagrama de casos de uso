@@ -1,0 +1,21 @@
+flowchart LR
+    Usuario(["Usuário"])
+    Bibliotecario(["Bibliotecário"])
+
+    subgraph SistemaBiblioteca["Sistema de Biblioteca"]
+        UC1(["Consultar livros"])
+        UC2(["Realizar empréstimo"])
+        UC3(["Devolver exemplar"])
+        UC4(["Cadastrar livro"])
+        UC5(["Consultar empréstimos em atraso"])
+    end
+
+    Usuario --- UC1
+    Usuario --- UC2
+    Usuario --- UC3
+
+    UC1 --- Bibliotecario
+    UC2 --- Bibliotecario
+    UC3 --- Bibliotecario
+    UC4 --- Bibliotecario
+    UC5 --- Bibliotecario

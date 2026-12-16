@@ -1,0 +1,36 @@
+Etapa 1 – Identificação dos Requisitos
+Principal problema a ser resolvido: Substituir o registro manual de empréstimos da biblioteca, que dificulta o controle preciso dos livros disponíveis no acervo, a gestão dos usuários cadastrados e o acompanhamento das datas de devolução.
+
+Atores do sistema:
+
+Usuário: Aluno, professor ou leitor cadastrado que consulta livros, realiza empréstimos e efetua devoluções.
+
+Bibliotecário: Profissional responsável por cadastrar livros, controlar os exemplares físicos e consultar empréstimos em atraso.
+
+Requisitos Funcionais (RF):
+
+RF01 – Consultar livros: Permitir pesquisa no catálogo (por título, autor ou ISBN) e visualização da disponibilidade de exemplares.
+
+RF02 – Realizar empréstimo: Permitir o registro do empréstimo de exemplares disponíveis para usuários cadastrados.
+
+RF03 – Devolver exemplar: Registrar a devolução dos livros emprestados e atualizar imediatamente o status para disponível.
+
+RF04 – Cadastrar livro e controlar exemplares: Permitir ao bibliotecário cadastrar novos títulos e gerenciar a quantidade e situação dos exemplares físicos.
+
+RF05 – Consultar empréstimos em atraso: Permitir ao bibliotecário consultar a listagem de empréstimos com data de devolução vencida.
+
+Requisitos Não Funcionais (RNF):
+
+RNF01 – Segurança e Controle de Acesso: Exigir autenticação por login e senha, restringindo funcionalidades administrativas ao perfil de bibliotecário.
+
+RNF02 – Desempenho: As consultas ao acervo e verificação de disponibilidade devem retornar resultados em até 2 segundos.
+
+Regras de Negócio (RN) para o empréstimo:
+
+RN01: O empréstimo só ocorre se houver pelo menos um exemplar físico disponível (disponivel = true).
+
+RN02: O usuário deve estar cadastrado e sem empréstimos em atraso para ser autorizado a emprestar.
+
+RN03: Respeitar o limite máximo de exemplares simultâneos por usuário (ex.: até 3 livros) e o prazo padrão de devolução (ex.: 7 ou 14 dias).
+
+RN04: Ao confirmar o empréstimo, o exemplar passa para indisponível (disponivel = false), retornando a true somente após a devolução.

@@ -1,0 +1,31 @@
+# Diagrama UML — Atividade 08 (Sistema de Pagamentos)
+
+```mermaid
+classDiagram
+    class Pagamento {
+        -valor : double
+        +Pagamento(valor : double)
+        +getValor() : double
+        +setValor(valor : double) : void
+        +processarPagamento() : void
+        +exibirComprovante() : void
+    }
+    class PagamentoPix {
+        -chavePix : String
+        +PagamentoPix(valor : double, chavePix : String)
+        +getChavePix() : String
+        +setChavePix(chavePix : String) : void
+        +processarPagamento() : void
+        +exibirComprovante() : void
+    }
+    class PagamentoCartao {
+        -numeroParcelas : int
+        +PagamentoCartao(valor : double, numeroParcelas : int)
+        +getNumeroParcelas() : int
+        +setNumeroParcelas(numeroParcelas : int) : void
+        +processarPagamento() : void
+        +exibirComprovante() : void
+    }
+    Pagamento <|-- PagamentoPix
+    Pagamento <|-- PagamentoCartao
+```

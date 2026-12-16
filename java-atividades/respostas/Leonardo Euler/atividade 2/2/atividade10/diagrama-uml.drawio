@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net" modified="2026-12-10T22:00:00.000Z" agent="JavaUMLGenerator" version="24.7.17">
+  <diagram name="Diagrama de Classes" id="uml-class-diagram">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Superclasse -->
+        <mxCell id="super" value="&lt;b&gt;Transporte&lt;/b&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="280" y="40" width="280" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="super_attrs" value="- modelo : String&lt;br&gt;- capacidadePassageiros : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="super">
+          <mxGeometry y="36" width="280" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="super_line" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" vertex="1" parent="super">
+          <mxGeometry y="100" width="280" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="super_meths" value="+ Transporte(modelo : String, capacidadePassageiros : int)&lt;br&gt;+ getModelo() : String&lt;br&gt;+ setModelo(modelo : String) : void&lt;br&gt;+ getCapacidadePassageiros() : int&lt;br&gt;+ setCapacidadePassageiros(capacidadePassageiros : int) : void&lt;br&gt;+ mover() : void&lt;br&gt;+ exibirInformacoes() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="super">
+          <mxGeometry y="108" width="280" height="62" as="geometry" />
+        </mxCell>
+
+        <!-- Subclasse 1 -->
+        <mxCell id="sub1" value="&lt;b&gt;Onibus&lt;/b&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="80" y="290" width="290" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="sub1_attrs" value="- tarifa : double" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sub1">
+          <mxGeometry y="30" width="290" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sub1_line" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82b366;" vertex="1" parent="sub1">
+          <mxGeometry y="80" width="290" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="sub1_meths" value="+ Onibus(modelo : String, capacidadePassageiros : int, tarifa : double)&lt;br&gt;+ getTarifa() : double&lt;br&gt;+ setTarifa(tarifa : double) : void&lt;br&gt;+ mover() : void&lt;br&gt;+ exibirInformacoes() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sub1">
+          <mxGeometry y="88" width="290" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- Subclasse 2 -->
+        <mxCell id="sub2" value="&lt;b&gt;Bicicleta&lt;/b&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="450" y="290" width="290" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="sub2_attrs" value="- tipo : String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sub2">
+          <mxGeometry y="30" width="290" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sub2_line" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82b366;" vertex="1" parent="sub2">
+          <mxGeometry y="80" width="290" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="sub2_meths" value="+ Bicicleta(modelo : String, capacidadePassageiros : int, tipo : String)&lt;br&gt;+ getTipo() : String&lt;br&gt;+ setTipo(tipo : String) : void&lt;br&gt;+ mover() : void&lt;br&gt;+ exibirInformacoes() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="sub2">
+          <mxGeometry y="88" width="290" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- Herança Sub1 -> Super -->
+        <mxCell id="edge1" value="" style="endArrow=block;endSize=14;endFill=0;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.3;entryY=1;" edge="1" parent="1" source="sub1" target="super">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Herança Sub2 -> Super -->
+        <mxCell id="edge2" value="" style="endArrow=block;endSize=14;endFill=0;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.7;entryY=1;" edge="1" parent="1" source="sub2" target="super">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

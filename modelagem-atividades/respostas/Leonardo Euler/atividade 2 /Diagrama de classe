@@ -1,0 +1,34 @@
+classDiagram
+    class Livro {
+        -titulo: String
+        -autor: String
+        -isbn: String
+        +consultarDados(): void
+        +atualizarCadastro(): void
+    }
+
+    class Exemplar {
+        -codigo: int
+        -disponivel: boolean
+        +verificarDisponibilidade(): boolean
+        +alterarStatus(status: boolean): void
+    }
+
+    class Usuario {
+        -nome: String
+        -matricula: String
+        +consultarLivros(): void
+        +verificarSituacao(): boolean
+    }
+
+    class Emprestimo {
+        -dataEmprestimo: Date
+        -dataDevolucao: Date
+        +registrarEmprestimo(): void
+        +registrarDevolucao(): void
+        +verificarAtraso(): boolean
+    }
+
+    Livro "1" o-- "1..*" Exemplar : possui
+    Usuario "1" --> "0..*" Emprestimo : realiza
+    Exemplar "1" --> "0..*" Emprestimo : associado a
