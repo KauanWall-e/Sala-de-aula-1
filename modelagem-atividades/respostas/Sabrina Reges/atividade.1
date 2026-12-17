@@ -1,0 +1,100 @@
+Aluna: Sabrina Reges Barbosa da Silva
+
+Estudo de Caso 1 — Conecta Campus
+1. Concepção
+
+Problema identificado:
+
+A universidade possui diferentes sistemas para disponibilizar informações acadêmicas, o que dificulta o acesso dos usuários. Além disso, a plataforma atual apresenta lentidão e não oferece uma comunicação eficiente entre alunos, professores e coordenação.
+
+Objetivo do projeto:
+
+Desenvolver uma plataforma integrada que facilite o acesso às informações universitárias. O sistema deverá permitir que os estudantes acompanhem suas notas, horários e comunicados, enquanto os professores poderão compartilhar conteúdos e informações com suas turmas. A coordenação também poderá divulgar eventos e atualizações institucionais.
+
+2. Elicitação
+
+Principais stakeholders:
+
+Estudantes;
+Professores;
+Coordenadores dos cursos;
+Direção da universidade;
+Funcionários da secretaria;
+Profissionais responsáveis pela tecnologia da informação.
+
+Técnicas utilizadas para levantar os requisitos:
+
+1. Entrevistas: Realizar conversas com representantes dos diferentes setores da universidade para identificar suas necessidades. Os participantes poderão explicar quais dificuldades encontram no sistema atual e quais melhorias consideram importantes.
+
+2. Questionários: Disponibilizar formulários digitais para os estudantes e professores responderem. Dessa maneira, será possível reunir opiniões de um número maior de usuários e identificar os recursos mais necessários.
+
+3. Observação: Acompanhar a utilização da plataforma atual por alunos e professores, identificando dificuldades de navegação, funcionalidades pouco intuitivas e problemas que prejudicam a realização das atividades.
+
+3. Análise e Modelagem
+
+Requisitos funcionais:
+
+ID	Descrição
+RF01	O sistema deverá disponibilizar aos estudantes a consulta de suas notas.
+RF02	A plataforma deverá apresentar os horários das aulas de cada aluno.
+RF03	O sistema deverá publicar avisos e informar os estudantes sobre novas atualizações.
+RF04	Os professores deverão conseguir compartilhar materiais didáticos com suas turmas.
+RF05	A plataforma deverá permitir a divulgação de comunicados pelos professores.
+RF06	A coordenação deverá poder cadastrar e divulgar eventos acadêmicos.
+RF07	Todos os usuários deverão realizar autenticação para acessar o sistema.
+
+Requisitos não funcionais:
+
+ID	Descrição
+RNF01	Segurança: os dados acadêmicos deverão permanecer protegidos e disponíveis somente para usuários autorizados.
+RNF02	Desempenho: a plataforma deverá apresentar respostas rápidas, inclusive em períodos de grande utilização.
+RNF03	Usabilidade: a interface deverá ser intuitiva, permitindo que novos usuários utilizem suas funções sem dificuldades.
+4. Negociação — Método MoSCoW
+
+Os requisitos foram classificados de acordo com sua importância e prioridade para o desenvolvimento da primeira versão.
+
+Categoria	Requisitos e funcionalidades
+Must Have (Obrigatório)	RF01 (consulta de notas), RF02 (horários), RF03 (avisos), RF04 (materiais), RF07 (autenticação), RNF01 (segurança) e RNF02 (desempenho).
+Should Have (Importante)	RF05 (comunicados), RF06 (eventos acadêmicos) e RNF03 (usabilidade).
+Could Have (Desejável)	Envio de notificações pelo celular e integração com calendário acadêmico.
+Won't Have (Fora desta versão)	Implementação de um chat para conversas diretas entre estudantes e professores.
+
+Justificativa das prioridades:
+
+As funções de consulta de notas, horários, avisos e compartilhamento de materiais foram consideradas essenciais, pois representam os principais serviços que a plataforma deverá oferecer. A autenticação e a segurança também são indispensáveis para proteger as informações dos usuários.
+
+O desempenho recebeu prioridade elevada porque um dos problemas identificados na universidade é justamente a lentidão do sistema atual.
+
+A divulgação de comunicados e eventos foi classificada como importante, mas poderá ser implementada posteriormente, sem comprometer o funcionamento inicial da plataforma.
+
+Já o chat foi deixado para uma versão futura, pois sua implementação exigiria mais recursos e poderia aumentar o prazo de desenvolvimento.
+
+5. Especificação dos Requisitos
+
+Para tornar as características de rapidez, segurança e facilidade de utilização mais claras, foram definidos critérios que poderão ser avaliados durante os testes.
+
+Requisitos mensuráveis:
+
+ID	Descrição
+RNF01 — Desempenho	Pelo menos 95% das páginas deverão ser carregadas em até 3 segundos, considerando até 1.000 usuários conectados simultaneamente.
+RNF02 — Segurança	O acesso às informações acadêmicas deverá exigir autenticação. As senhas deverão ser armazenadas de forma protegida por hash e o acesso deverá ser bloqueado após cinco tentativas incorretas de login.
+RNF03 — Usabilidade	Pelo menos 90% dos participantes dos testes deverão conseguir consultar suas notas em até três cliques, sem receber auxílio.
+
+Formas de verificar os requisitos:
+
+Desempenho: executar testes de carga utilizando ferramentas como Apache JMeter para verificar o tempo de resposta da plataforma durante acessos simultâneos.
+Segurança: tentar acessar páginas restritas sem realizar login e verificar se o sistema bloqueia o acesso. Também deverão ser realizadas tentativas de autenticação com senhas incorretas.
+Usabilidade: selecionar um grupo de estudantes para utilizar a plataforma e observar o tempo e a quantidade de cliques necessários para consultar as notas.
+6. Validação
+
+Para garantir que o sistema esteja de acordo com as necessidades dos usuários, serão aplicados três procedimentos principais:
+
+1. Revisão dos requisitos: reunir representantes dos estudantes, professores e coordenação para analisar os requisitos definidos. Nessa etapa, os participantes poderão apontar informações ausentes, inconsistências ou funcionalidades que precisam ser modificadas.
+
+2. Criação de protótipos: desenvolver modelos visuais das principais telas da plataforma e apresentá-los aos usuários. Essa atividade permitirá avaliar a organização das informações e a facilidade de navegação antes da programação definitiva.
+
+3. Testes de aceitação: disponibilizar o sistema para que os usuários realizem tarefas semelhantes às suas atividades acadêmicas do cotidiano. Ao final, será possível verificar se as funcionalidades atendem às necessidades estabelecidas e se o resultado está de acordo com o que foi solicitado.
+
+Conclusão
+
+O desenvolvimento da plataforma Conecta Campus busca centralizar os serviços acadêmicos e melhorar a comunicação entre os diferentes integrantes da universidade. A aplicação das etapas de Engenharia de Requisitos permite identificar necessidades, estabelecer prioridades e definir critérios para que o sistema seja desenvolvido de maneira organizada, segura e eficiente.
