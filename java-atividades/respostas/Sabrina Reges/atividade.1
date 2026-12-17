@@ -1,0 +1,739 @@
+ATIVIDADES DE PROGRAMAÇÃO JAVA
+
+Aluna: Sabrina Reges Barbosa da Silva Disciplina: Programação Java Conteúdo: Programação Orientada a Objetos — Atividades 01 a 13
+
+ATIVIDADE 01 — CONTA BANCÁRIA
+
+Arquivo: ContaBancaria.java
+
+java
+
+public class ContaBancaria {
+    String nomeTitular;
+    int numero;
+    double saldoAtual;
+
+    public ContaBancaria(String titular, int numeroConta, double saldoInicial) {
+        this.nomeTitular = titular;
+        this.numero = numeroConta;
+        this.saldoAtual = saldoInicial;
+    }
+
+    public void depositar(double valor) {
+        if (valor > 0) {
+            saldoAtual += valor;
+            System.out.println("Deposito efetuado com sucesso!");
+        } else {
+            System.out.println("Informe um valor valido.");
+        }
+    }
+
+    public void sacar(double valor) {
+        if (valor > 0 && valor <= saldoAtual) {
+            saldoAtual -= valor;
+            System.out.println("Saque efetuado com sucesso!");
+        } else {
+            System.out.println("Nao foi possivel realizar o saque.");
+        }
+    }
+
+    public void exibirSaldo() {
+        System.out.println("Titular: " + nomeTitular);
+        System.out.println("Conta: " + numero);
+        System.out.println("Saldo atual: R$ " + saldoAtual);
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        ContaBancaria minhaConta =
+            new ContaBancaria("Maria", 12345, 1000);
+
+        minhaConta.exibirSaldo();
+
+        minhaConta.depositar(500);
+        minhaConta.exibirSaldo();
+
+        minhaConta.sacar(200);
+        minhaConta.exibirSaldo();
+    }
+}
+
+ATIVIDADE 02 — ALUNO
+
+Arquivo: Aluno.java
+
+java
+
+public class Aluno {
+    String nome;
+    int idade;
+    String curso;
+    int codigoMatricula;
+
+    public Aluno(String nome, int idade, String curso, int matricula) {
+        this.nome = nome;
+        this.idade = idade;
+        this.curso = curso;
+        this.codigoMatricula = matricula;
+    }
+
+    public void exibirDados() {
+        System.out.println("Aluno: " + nome);
+        System.out.println("Idade: " + idade + " anos");
+        System.out.println("Curso matriculado: " + curso);
+        System.out.println("Matricula: " + codigoMatricula);
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Aluno estudante1 = new Aluno("Maria", 20, "ADS", 101);
+        Aluno estudante2 = new Aluno("Joao", 22, "Computacao", 102);
+        Aluno estudante3 = new Aluno("Ana", 19, "ADS", 103);
+
+        estudante1.exibirDados();
+        System.out.println("----------------");
+
+        estudante2.exibirDados();
+        System.out.println("----------------");
+
+        estudante3.exibirDados();
+    }
+}
+
+ATIVIDADE 03 — CARRO
+
+Arquivo: Carro.java
+
+java
+
+public class Carro {
+    String modelo;
+    String fabricante;
+    int ano;
+    boolean ligado;
+
+    public Carro(String modelo, String marca, int ano) {
+        this.modelo = modelo;
+        this.fabricante = marca;
+        this.ano = ano;
+        this.ligado = false;
+    }
+
+    public void ligar() {
+        if (ligado == false) {
+            ligado = true;
+            System.out.println("O veiculo foi ligado!");
+        } else {
+            System.out.println("O veiculo ja esta funcionando.");
+        }
+    }
+
+    public void desligar() {
+        if (ligado == true) {
+            ligado = false;
+            System.out.println("O veiculo foi desligado!");
+        } else {
+            System.out.println("O veiculo ja esta desligado.");
+        }
+    }
+
+    public void exibirInformacoes() {
+        System.out.println("Modelo: " + modelo);
+        System.out.println("Fabricante: " + fabricante);
+        System.out.println("Ano de fabricacao: " + ano);
+        System.out.println("Situacao: " + ligado);
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Carro primeiroCarro = new Carro("Civic", "Honda", 2020);
+        Carro segundoCarro = new Carro("Onix", "Chevrolet", 2022);
+
+        primeiroCarro.exibirInformacoes();
+        primeiroCarro.ligar();
+        primeiroCarro.ligar();
+        primeiroCarro.desligar();
+
+        System.out.println("----------------");
+
+        segundoCarro.exibirInformacoes();
+        segundoCarro.ligar();
+    }
+}
+
+ATIVIDADE 04 — PRODUTO
+
+Arquivo: Produto.java
+
+java
+
+public class Produto {
+    String nome;
+    double preco;
+    int quantidade;
+
+    public Produto(String nome, double preco, int quantidade) {
+        this.nome = nome;
+        this.preco = preco;
+        this.quantidade = quantidade;
+    }
+
+    public double calcularValorEstoque() {
+        double total = preco * quantidade;
+        return total;
+    }
+
+    public void aplicarDesconto(double porcentagem) {
+        double desconto = preco * porcentagem / 100;
+        preco -= desconto;
+    }
+
+    public void exibirProduto() {
+        System.out.println("Produto: " + nome);
+        System.out.println("Preco unitario: R$ " + preco);
+        System.out.println("Unidades disponiveis: " + quantidade);
+        System.out.println("Total em estoque: R$ " + calcularValorEstoque());
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Produto item1 = new Produto("Notebook", 2500, 5);
+        Produto item2 = new Produto("Mouse", 50, 10);
+        Produto item3 = new Produto("Teclado", 100, 8);
+
+        item1.exibirProduto();
+
+        item1.aplicarDesconto(10);
+
+        System.out.println("Produto com desconto:");
+        item1.exibirProduto();
+
+        System.out.println("----------------");
+
+        item2.exibirProduto();
+        item3.exibirProduto();
+    }
+}
+
+ATIVIDADE 05 — CELULAR
+
+Arquivo: Celular.java
+
+java
+
+public class Celular {
+    String marca;
+    String modelo;
+    int nivelBateria;
+
+    public Celular(String marca, String modelo, int bateria) {
+        this.marca = marca;
+        this.modelo = modelo;
+        this.nivelBateria = bateria;
+    }
+
+    public void ligar() {
+        System.out.println("O celular esta ligado.");
+    }
+
+    public void carregarBateria() {
+        nivelBateria = 100;
+        System.out.println("Carga completa!");
+    }
+
+    public void exibirInformacoes() {
+        System.out.println("Fabricante: " + marca);
+        System.out.println("Aparelho: " + modelo);
+        System.out.println("Carga da bateria: " + nivelBateria + "%");
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Celular aparelho1 = new Celular("Samsung", "Galaxy A", 50);
+        Celular aparelho2 = new Celular("Apple", "iPhone", 30);
+
+        aparelho1.exibirInformacoes();
+        aparelho1.ligar();
+        aparelho1.carregarBateria();
+
+        System.out.println("----------------");
+
+        aparelho2.exibirInformacoes();
+        aparelho2.ligar();
+    }
+}
+
+ATIVIDADE 06 — CACHORRO
+
+Arquivo: Cachorro.java
+
+java
+
+public class Cachorro {
+    String nome;
+    String raca;
+    int idade;
+
+    public Cachorro(String nome, String raca, int idade) {
+        this.nome = nome;
+        this.raca = raca;
+        this.idade = idade;
+    }
+
+    public void latir() {
+        System.out.println(nome + " esta fazendo: Au au au!");
+    }
+
+    public void brincar() {
+        System.out.println(nome + " esta se divertindo.");
+    }
+
+    public void exibirDados() {
+        System.out.println("Nome do cachorro: " + nome);
+        System.out.println("Raca: " + raca);
+        System.out.println("Idade: " + idade + " anos");
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Cachorro pet1 = new Cachorro("Rex", "Labrador", 3);
+        Cachorro pet2 = new Cachorro("Bob", "Poodle", 2);
+        Cachorro pet3 = new Cachorro("Luna", "Vira-lata", 4);
+
+        pet1.exibirDados();
+        pet1.latir();
+        pet1.brincar();
+
+        System.out.println("----------------");
+
+        pet2.exibirDados();
+
+        System.out.println("----------------");
+
+        pet3.exibirDados();
+    }
+}
+
+ATIVIDADE 07 — MÉDIA DO ALUNO
+
+Arquivo: Aluno.java
+
+java
+
+public class Aluno {
+    String nome;
+    double primeiraNota;
+    double segundaNota;
+
+    public Aluno(String nome, double nota1, double nota2) {
+        this.nome = nome;
+        this.primeiraNota = nota1;
+        this.segundaNota = nota2;
+    }
+
+    public double calcularMedia() {
+        return (primeiraNota + segundaNota) / 2;
+    }
+
+    public void exibirResultado() {
+        double mediaFinal = calcularMedia();
+
+        System.out.println("Estudante: " + nome);
+        System.out.println("Media final: " + mediaFinal);
+
+        if (mediaFinal >= 7) {
+            System.out.println("Situacao: Aprovado!");
+        } else {
+            System.out.println("Situacao: Reprovado!");
+        }
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Aluno estudante1 = new Aluno("Maria", 8, 9);
+        Aluno estudante2 = new Aluno("Joao", 5, 6);
+
+        estudante1.exibirResultado();
+
+        System.out.println("----------------");
+
+        estudante2.exibirResultado();
+    }
+}
+
+ATIVIDADE 08 — LÂMPADA
+
+Arquivo: Lampada.java
+
+java
+
+public class Lampada {
+    String cor;
+    int potencia;
+    boolean ligada;
+
+    public Lampada(String cor, int potencia, boolean ligada) {
+        this.cor = cor;
+        this.potencia = potencia;
+        this.ligada = ligada;
+    }
+
+    public void ligar() {
+        ligada = true;
+        System.out.println("A lampada esta acesa.");
+    }
+
+    public void desligar() {
+        ligada = false;
+        System.out.println("A lampada foi apagada.");
+    }
+
+    public void mostrarEstado() {
+        System.out.println("Cor da lampada: " + cor);
+        System.out.println("Potencia: " + potencia + "W");
+        System.out.println("Estado atual: " + ligada);
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Lampada luz1 = new Lampada("Branca", 60, true);
+        Lampada luz2 = new Lampada("Amarela", 40, false);
+
+        luz1.mostrarEstado();
+        luz1.desligar();
+
+        System.out.println("----------------");
+
+        luz2.mostrarEstado();
+        luz2.ligar();
+    }
+}
+
+ATIVIDADE 09 — LIVRO
+
+Arquivo: Livro.java
+
+java
+
+public class Livro {
+    String titulo;
+    String autor;
+    int numeroPaginas;
+    boolean aberto;
+
+    public Livro(String titulo, String autor, int paginas) {
+        this.titulo = titulo;
+        this.autor = autor;
+        this.numeroPaginas = paginas;
+        this.aberto = false;
+    }
+
+    public void abrirLivro() {
+        aberto = true;
+        System.out.println("A leitura do livro foi iniciada.");
+    }
+
+    public void fecharLivro() {
+        aberto = false;
+        System.out.println("O livro foi fechado.");
+    }
+
+    public void mostrarDetalhes() {
+        System.out.println("Obra: " + titulo);
+        System.out.println("Escritor: " + autor);
+        System.out.println("Total de paginas: " + numeroPaginas);
+        System.out.println("Livro aberto: " + aberto);
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Livro obra1 = new Livro("Dom Casmurro", "Machado de Assis", 256);
+        Livro obra2 = new Livro("O Pequeno Principe", "Antoine de Saint-Exupery", 96);
+        Livro obra3 = new Livro("A Hora da Estrela", "Clarice Lispector", 88);
+
+        obra1.mostrarDetalhes();
+        obra1.abrirLivro();
+
+        System.out.println("----------------");
+
+        obra2.mostrarDetalhes();
+        obra2.abrirLivro();
+
+        System.out.println("----------------");
+
+        obra3.mostrarDetalhes();
+        obra3.fecharLivro();
+    }
+}
+
+ATIVIDADE 10 — CALCULADORA
+
+Arquivo: Calculadora.java
+
+java
+
+public class Calculadora {
+
+    public double somar(double valor1, double valor2) {
+        return valor1 + valor2;
+    }
+
+    public double subtrair(double valor1, double valor2) {
+        return valor1 - valor2;
+    }
+
+    public double multiplicar(double valor1, double valor2) {
+        return valor1 * valor2;
+    }
+
+    public double dividir(double valor1, double valor2) {
+        if (valor2 == 0) {
+            System.out.println("Nao e permitido dividir por zero!");
+            return 0;
+        }
+
+        return valor1 / valor2;
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Calculadora calc = new Calculadora();
+
+        System.out.println("Resultado da soma: " + calc.somar(10, 5));
+        System.out.println("Resultado da subtracao: " + calc.subtrair(10, 5));
+        System.out.println("Resultado da multiplicacao: " + calc.multiplicar(10, 5));
+        System.out.println("Resultado da divisao: " + calc.dividir(10, 5));
+        System.out.println("Teste de divisao por zero: " + calc.dividir(10, 0));
+    }
+}
+
+ATIVIDADE 11 — TELEVISÃO
+
+Arquivo: Televisao.java
+
+java
+
+public class Televisao {
+    String marca;
+    int volume;
+    int canal;
+
+    public Televisao(String marca, int volume, int canal) {
+        this.marca = marca;
+        this.volume = volume;
+        this.canal = canal;
+    }
+
+    public void aumentarVolume() {
+        if (volume < 100) {
+            volume = volume + 1;
+        }
+
+        System.out.println("Volume atualizado: " + volume);
+    }
+
+    public void diminuirVolume() {
+        if (volume > 0) {
+            volume = volume - 1;
+        }
+
+        System.out.println("Volume atualizado: " + volume);
+    }
+
+    public void mudarCanal(int novoCanal) {
+        if (novoCanal > 0) {
+            canal = novoCanal;
+            System.out.println("Canal selecionado: " + canal);
+        } else {
+            System.out.println("Canal invalido.");
+        }
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Televisao televisao = new Televisao("Samsung", 50, 10);
+
+        televisao.aumentarVolume();
+        televisao.diminuirVolume();
+        televisao.mudarCanal(5);
+    }
+}
+
+ATIVIDADE 12 — CONTROLE DE ESTOQUE
+
+Arquivo: Produto.java
+
+java
+
+public class Produto {
+    String nome;
+    double preco;
+    int quantidade;
+
+    public Produto(String nome, double preco, int quantidade) {
+        this.nome = nome;
+        this.preco = preco;
+        this.quantidade = quantidade;
+    }
+
+    public void adicionarEstoque(int qtd) {
+        if (qtd > 0) {
+            quantidade += qtd;
+            System.out.println("Novas unidades adicionadas ao estoque.");
+        } else {
+            System.out.println("Informe uma quantidade positiva.");
+        }
+    }
+
+    public void retirarEstoque(int qtd) {
+        if (qtd > 0 && qtd <= quantidade) {
+            quantidade -= qtd;
+            System.out.println("Produtos retirados com sucesso.");
+        } else {
+            System.out.println("Nao foi possivel retirar essa quantidade.");
+        }
+    }
+
+    public void mostrarEstoque() {
+        System.out.println("Nome do produto: " + nome);
+        System.out.println("Quantidade disponivel: " + quantidade);
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        Produto material = new Produto("Caderno", 20, 10);
+
+        System.out.println("Estoque inicial:");
+        material.mostrarEstoque();
+
+        material.adicionarEstoque(5);
+
+        System.out.println("Depois da entrada:");
+        material.mostrarEstoque();
+
+        material.retirarEstoque(3);
+
+        System.out.println("Depois da retirada:");
+        material.mostrarEstoque();
+    }
+}
+
+ATIVIDADE 13 — AR-CONDICIONADO
+
+Arquivo: ArCondicionado.java
+
+java
+
+public class ArCondicionado {
+    String marca;
+    int temperatura;
+    boolean ligado;
+
+    public ArCondicionado(String marca, int temperatura) {
+        this.marca = marca;
+        this.temperatura = temperatura;
+        this.ligado = false;
+    }
+
+    public void ligar() {
+        ligado = true;
+        System.out.println("Equipamento ligado com sucesso.");
+    }
+
+    public void desligar() {
+        ligado = false;
+        System.out.println("Equipamento desligado.");
+    }
+
+    public void aumentarTemperatura() {
+        if (temperatura < 30) {
+            temperatura++;
+        }
+
+        System.out.println("Temperatura atual: " + temperatura + " graus");
+    }
+
+    public void diminuirTemperatura() {
+        if (temperatura > 16) {
+            temperatura--;
+        }
+
+        System.out.println("Temperatura atual: " + temperatura + " graus");
+    }
+}
+
+Arquivo: Main.java
+
+java
+
+public class Main {
+    public static void main(String[] args) {
+        ArCondicionado equipamento =
+            new ArCondicionado("Samsung", 22);
+
+        equipamento.ligar();
+        equipamento.aumentarTemperatura();
+        equipamento.diminuirTemperatura();
+        equipamento.desligar();
+    }
+}
